@@ -2,7 +2,7 @@
 
 cask "dashyear" do
   version "1.0.0"
-  sha256 "1458133b620fc3e34c8fc78893a1d1e4291d4ad4e289a49b5d29498a2c3881f4"
+  sha256 "60515ae2f89caa33acf91ffbf745b2732640b6d2e5ff8ec4a41ebac5d2a92ce3"
 
   url "https://github.com/Powerbeat/Dashyear-Releases/releases/download/#{version}/Dashyear_#{version}_universal.dmg"
   name "Dashyear"
