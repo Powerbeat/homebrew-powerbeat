@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "dashyear" do
-  version "1.0.0"
-  sha256 "60515ae2f89caa33acf91ffbf745b2732640b6d2e5ff8ec4a41ebac5d2a92ce3"
+  version "1.1.0"
+  sha256 "d30e31d4a4e226899ec6a706f7c63eae25e0491ffba95574be09c851fbfbbaf1"
 
   url "https://github.com/Powerbeat/Dashyear-Releases/releases/download/#{version}/Dashyear_#{version}_universal.dmg"
   name "Dashyear"
@@ -17,13 +17,6 @@ cask "dashyear" do
   depends_on macos: ">= :ventura"
 
   app "Dashyear.app"
-
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Dashyear.app"],
-        writable_paths: ["Dashyear.app"],
-        writable_base:  :appdir
-  end
 
   zap trash: [
     "~/Library/Application Support/ai.powerbeat.dashyear",
